@@ -1,0 +1,23 @@
+Transformer training analysis
+
+steps_recorded: 5
+first_step: 1
+last_step: 200
+eval_loss_start: 3.5381
+eval_loss_end: 0.2042
+eval_loss_drop: 3.3339
+best_step: 200
+best_eval_loss: 0.2042
+final_perplexity: 1.2266
+token_accuracy_start: 0.0462
+token_accuracy_end: 0.9785
+token_accuracy_gain: 0.9323
+device: cpu
+torch_version: 2.12.1+cpu
+parameter_count: 232370
+checkpoint: checkpoints\tiny_transformer.pt
+generated: [3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25]
+
+qkv_weight_norms:
+  layer 0: q=6.7675, k=6.8049, v=6.5884, out=6.5343
+  layer 1: q=6.8295, k=6.8857, v=6.7292, out=6.7596
